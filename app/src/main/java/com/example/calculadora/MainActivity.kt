@@ -349,7 +349,7 @@ fun ResultScreen(
 fun SummaryItem(label: String, value: Double) {
     Column {
         Text(
-            text = label, 
+            text = label, ssss
             style = MaterialTheme.typography.labelLarge, 
             color = MaterialTheme.colorScheme.primary
         )
